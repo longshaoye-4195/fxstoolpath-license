@@ -1,10 +1,10 @@
 {
   "ver": 1,
-  "pluginVer": "9.6.0",
-  "file": "plugin/FXSToolpathMachining_v9.6.0.dll",
-  "sha256": "d70ddc0a14c886941b87cfa325803ded074b2fad90e4d7997bc31f21f9a61c40",
-  "size": 7254016,
-  "note": "9.6.0 新增：反面排版（自动镜像+修方加刀+NC 正反分离输出）、封边预铣（切割刀路自动内缩生成预铣刀路）。",
-  "date": "2026-12-03T00:12:56.1528046Z",
-  "sig": "zHIQkNb3ESpz4mlvNDhicNWsA4/13+D5naBTxKtNEbAqJXRo7fuR6RkJC2JVoXbFzYCctYS87Ae5VcR7pAkf7NWDsolVyZ5OB0yebQKxvoLbSJt2UTVnJCOMvIRRCyNzrN2V0u9fyETTferJ9QfHspKJ4xWQRPDNZEK/P2W0Y7Q6IRTR4hcGnK/FXkAXqHUf70chGxF8ctP8p6Plzv0Ny05a2Cy1oGjQTTCuHJmf/DYZXl5YpNvjUHluMdZgFke0mPYVUtwCU51W8pP0EMRrkVejjhvhAoJn4Ilgvf7NScmecgNsC/ipCvdWdSHr25e6WiVABdzfSRr5mEAIYknpqQ=="
+  "pluginVer": "9.6.1",
+  "file": "plugin/FXSToolpathMachining_v9.6.1.dll",
+  "sha256": "9450bf153dcf741c835d1532183b69a7c3534504cdd409a3539e7dade0f21965",
+  "size": 7340032,
+  "note": "修复：多色排版开启时，官方设置未设材料列的情况下导入表格会卡死的问题；导入流程不再阻塞界面。",
+  "date": "2026-12-04T14:48:23.9311657Z",
+  "sig": "WZrlHvE2Ea1/s/scUh9/FVKHuVkqVHpDEA67b609UtxSY8jH1IhcmHOU1HD+hJyUF7zfDqjF8pWpv0RRf+wtK010CTliSGZeQMRh4KC1YJLxlWTVzUaNNRN0WRbB285j1ERMlVZF4zpzrd3nvLke5pcUDkvWNb2qjD910Ea/UDvrioAlj4VE4PB3yMdolSCMO895u85DJShlfjGOoyKehXh2+8kHkkdjOTsZvUk1RZQk3uGoil3agf9EbeeoYoR+6se0u36F+aOX6xfW7f3UeDHz0AAQ0VXvFYebVtQNfQFCvOKdzxput9QLdSs+Au0Cmnl816vis+onJcJvZRgMyQ=="
 }
