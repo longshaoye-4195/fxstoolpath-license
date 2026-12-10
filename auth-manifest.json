@@ -1,13 +1,13 @@
 {
   "ver": 1,
-  "iat": "2026-11-30T00:09:24.8068202Z",
-  "note": "签发于 2026-11-30 08:09 | 客户 18 台",
+  "iat": "2026-12-10T08:53:56.2677845Z",
+  "note": "签发于 2026-12-10 16:53 | 客户 18 台",
   "grants": [
     {
       "hwid": "BCA42A34F1DCFA883DF75A156C9AFC09CD36F374EE25C5ECEDC361E27A385663",
       "cust": "冯龙浩",
       "exp": "2026-12-29T23:57:13Z",
-      "rev": false
+      "rev": true
     },
     {
       "hwid": "E8A6101EC3BACB5CEBBE7FE70A0FB765555A6AD147A9BAA269B940E375BC86F5",
@@ -112,5 +112,5 @@
       "rev": true
     }
   ],
-  "sig": "d/j57yrfeNFcoBAbDM47cufhdAQammj9TJBJ4okozND9ef1mlV4yo7p1iF+8PEMrH/hYSn8nmZrL8RjbZOlDxJ2b04Ft6n6LQ5i/gcV2bnh6c/qSo570+GRxOBzwQzbZTZ1cKjmkV9OcNdas2/u/UJJwduygxCgCSqze1Zgh/M/VlzmUNlr1hSqgmrAFinMElt49nDx6iraKFApmBKXHd6d0YitGCNZdoQvMRBb3HOjnb/vpLO5x6OzQcfkmkZP++XtJPFQx9+4qeW6fqh7ZLopb2ixC4L7uAVYfhPyodTLOzseHAYmW1/9atKWIrv1eoUABIuGMlPO0QjaFgN3fPA=="
+  "sig": "tZp6IVmU6Hs8WhDPD82FxNTGRHcl4Hz6MCTLv8pLjZ2HwMxWKkTUfFZevseUEIy2a5bGbddRJJkYn9ZSYtRIVfERmYyYno9BBMHXvRvUNXOtMcKFUhPC+xYF3scIYZMnwslQHzmTGc72A3oozOPtRVEnwOPqpp0SipHJWTBmjm3e3bVDi7pRqTbt7Qzlx3/zzpp/1Bcobo88lbTi6R+sEdT4U3j8SDUpJRV6mkXXDY0dPI0yY+wuyEI00pIAUSWVI28eoRxyWzlbz+YW5IQAkTZq2Ngr7c3hvClD2T1tX0YdycPMNNSlwDp2EregpigpfLY3puY9bfPjj4NxYK4N2g=="
 }
