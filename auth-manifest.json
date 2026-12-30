@@ -1,13 +1,14 @@
 {
   "ver": 1,
-  "iat": "2026-12-11T03:25:10.8781927Z",
-  "note": "签发于 2026-12-11 11:25 | 客户 18 台",
+  "iat": "2026-12-30T02:18:40.4970183Z",
+  "note": "签发于 2026-12-30 10:18 | 客户 18 台",
   "grants": [
     {
       "hwid": "BCA42A34F1DCFA883DF75A156C9AFC09CD36F374EE25C5ECEDC361E27A385663",
       "cust": "冯龙浩",
-      "exp": "2026-12-29T23:57:13Z",
-      "rev": false
+      "exp": "2027-01-19T23:57:13Z",
+      "rev": false,
+      "feats": "roughing=1;engrave=1;pocket=1;mod.doorlookup=1;mod.doormigration=1;mod.savelegacy=1;mod.offcut=1;mod.multinest=1;mod.smallprec=1;mod.partlabel=1;mod.stresspre=1;mod.reversenest=1;mod.geoalign=1;mod.fillernest=1;mod.hingehole=1;mod.partsize=1"
     },
     {
       "hwid": "E8A6101EC3BACB5CEBBE7FE70A0FB765555A6AD147A9BAA269B940E375BC86F5",
@@ -112,5 +113,5 @@
       "rev": true
     }
   ],
-  "sig": "xPTIBu+TALtYNWATN/SqEPie1fa0NUXj+PnohLYq1oypNkrMeFmy5MuoD56rxC3ctIiYYTl9eK8YcPHT1E90ae3iwemnLS1Y2rnbkh7rfd4QqZ2cHNnwgc3pcI4cn29+qvPVP1rSzFYETL7rgN+zxjE4HbgT6MJLSF1Y0tk7Yg/tC9h/qPBJlx4TcZrResHPOcv3tE5GyGY/xdYOZR9NnJ76srrdXb5JB/EuDGzqbkYeOkBLA6a+HY7XhAEurWQpWqdZmp6DWp/X1sowZsU7rGW2f42C5x/x5P91DUgGoKzz+fyXBFiX9+l1G+8xwPGxJzWoax6HjAL4cp8JmFINjg=="
+  "sig": "ZnZ1T7LYgPTKGbhE7DKQb9ghDbN08Y2kzCGR6/HZ9AspXL5ZaHYu04Z2EbQ+5zij6A8qfu2nJyrChd7iVYTv9FRfUjwHcNoyw4YBP2RumpG9T5ZdFh1v4U+795rH1p/2pF6GdLsWU5H0uehjTpvuvxO3xf1PDSCE47/7vSo23BEAHAqRHbhDIwvmaEBdK9IjgEDpp/GwE0LI/B6q3/RrFt5ObhYZfzIDNmCUeH6hhA5oBjY4Mv8mp+qO2zvvTxVag2ILn/Nvd2ptcxznWnvX8oXblVXs3rmhfkuqFCR5QB9xfusgS69XVK7L7RqeNNQGcHLnLL8RB8scBziq2juZ9w=="
 }
